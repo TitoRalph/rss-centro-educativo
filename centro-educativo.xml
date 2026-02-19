@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Noticias sobre centros educativos</title>
+    <link>https://www.educacion.es</link>
+    <atom:link
+      href="http://www.ejemplo.com/centro_educativo.xml"
+      rel="self"
+      type="application/rss+xml" />
+    <description>Canal RSS con noticias relacionadas con centros educativos</description>
+
+    <item>
+      <title>Una protesta estudiantil denunciara el deterioro de la educacion</title>
+      <description>
+        Una protesta estudiantil denuncia el deterioro de la educacion publica en el sur de Madrid
+        y reclama un plan de inversion urgente.
+      </description>
+      <link>https://www.europapress.es/</link>
+      <guid isPermaLink="true">https://www.europapress.es/</guid>
+      <pubDate>Thu, 19 Feb 2026 09:00:00 GMT</pubDate>
+    </item>
+
+    <item>
+      <title>Trabajos de reparacion en los 30 centros educativos</title>
+      <description>
+        Han comenzado los trabajos de reparacion en varios centros educativos afectados
+        por problemas en sus infraestructuras.
+      </description>
+      <link>https://www.hoy.es/</link>
+      <guid isPermaLink="true">https://www.hoy.es/</guid>
+      <pubDate>Tue, 17 Feb 2026 10:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>
